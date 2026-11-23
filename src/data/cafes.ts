@@ -4581,7 +4581,7 @@ export const cafes: Cafe[] = [
     region: "서울",
     description: "오다가다 들르기 좋은 작고 조용한 카페",
     tags: ["감성·인테리어"],
-    searchQuery: "카페키츠네 현대백화점 목동점",
+    searchQuery: "서울 양천구 목동동로 257",
     sourceUrl: "https://www.instagram.com/green_sori/p/CnJ4fgWyT0Q/",
     imageUrl: "/cafes/cafe-kitsune.jpg",
     commentSummary: "분위기가 예쁘다는 반응과 키츠네 모양 쿠키가 귀엽다는 댓글, 꼭 가보겠다는 반응이 많아요",
