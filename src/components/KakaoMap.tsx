@@ -1787,7 +1787,8 @@ export default function KakaoMap({ cafes }: Props) {
         ref={mapRef}
         // 휴대폰에선 화면 높이의 60%(최소 320px) — 지도 위아래로 잡고 스크롤할 공간을 남겨 지도에 갇히지 않게.
         // svh는 주소창이 접혀도 변하지 않는 높이라 지도 크기가 흔들리지 않는다. 640px 이상 화면은 기존 600px.
-        className={`h-[60svh] min-h-[320px] w-full rounded-2xl shadow-sm sm:h-[600px] ${view === "list" ? "hidden" : ""}`}
+        // 사진 액자처럼 크림색 테두리와 따뜻한 그림자를 둘러 지도를 감싼다
+        className={`h-[60svh] min-h-[320px] w-full rounded-2xl border-[5px] border-[#fbf7f0] shadow-[0_6px_24px_rgba(80,60,40,0.13)] ring-1 ring-[#e3d8c6] sm:h-[600px] dark:border-[#231b14] dark:ring-[#3a2e23] ${view === "list" ? "hidden" : ""}`}
       />
 
       {view === "list" && (
@@ -1825,9 +1826,10 @@ export default function KakaoMap({ cafes }: Props) {
                 return (
                   <div
                     key={cafe.id}
-                    className="group flex flex-col overflow-hidden rounded-xl border border-[#e9dfce] bg-white/80 shadow-sm transition-shadow hover:shadow-md dark:border-[#2e251c] dark:bg-[#201a14]"
+                    // 폴라로이드 사진처럼 크림색 여백 안에 사진을 담은 카드
+                    className="group flex flex-col rounded-2xl border border-[#eadfcd] bg-[#fffdf9] p-2 shadow-[0_2px_10px_rgba(80,60,40,0.07)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_24px_rgba(80,60,40,0.14)] dark:border-[#2e251c] dark:bg-[#201a14]"
                   >
-                    <div className="relative aspect-[4/3] overflow-hidden bg-[#f0e6d5] dark:bg-[#2a2018]">
+                    <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-[#f0e6d5] dark:bg-[#2a2018]">
                       {cafe.imageUrl &&
                         (cafe.sourceUrl ? (
                           <a
@@ -1887,7 +1889,7 @@ export default function KakaoMap({ cafes }: Props) {
                       </div>
                     </div>
 
-                    <div className="flex flex-1 flex-col p-3">
+                    <div className="flex flex-1 flex-col px-1.5 pb-1 pt-3">
                       <div className="mb-0.5 flex items-start gap-1.5">
                         {(cafe.tags ?? []).slice(0, 1).map((t) => (
                           <span
@@ -1897,7 +1899,7 @@ export default function KakaoMap({ cafes }: Props) {
                             title={t}
                           />
                         ))}
-                        <h3 className="text-[15px] font-semibold leading-snug text-[#2c2119] dark:text-[#f0e6d5]">
+                        <h3 className="text-base font-semibold leading-snug text-[#2c2119] dark:text-[#f0e6d5]">
                           {cafe.name}
                         </h3>
                       </div>

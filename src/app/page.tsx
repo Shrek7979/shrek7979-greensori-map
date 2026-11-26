@@ -50,6 +50,20 @@ export default function Home() {
       </header>
 
       <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-6">
+        <section className="mb-5 sm:mb-6">
+          <p
+            className="text-xs font-semibold uppercase tracking-[0.22em] text-[#a2865f] dark:text-[#b39a76]"
+            style={{ fontFamily: "var(--font-fredoka)" }}
+          >
+            Coffee · Spaces · Travel
+          </p>
+          <h2 className="mt-1.5 text-xl font-semibold leading-snug text-[#3d2c1e] sm:text-2xl dark:text-[#f0e6d5]">
+            오늘은 어느 카페에서 쉬어 갈까요?
+          </h2>
+          <p className="mt-1 text-sm leading-relaxed text-[#6e5a41] dark:text-[#b09b7e]">
+            그린소리가 직접 다녀온 {cafes.length}곳의 카페를 지도와 목록으로 천천히 둘러보세요.
+          </p>
+        </section>
         <KakaoMap cafes={cafes} />
       </main>
 
