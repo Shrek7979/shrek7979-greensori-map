@@ -2528,7 +2528,7 @@ export const cafes: Cafe[] = [
     region: "서울",
     description: "사진집·필름·LP가 있는 필름현상소 겸 카페",
     tags: ["LP·음악"],
-    searchQuery: "서울 성북구 창경궁로43길",
+    searchQuery: "서울 성북구 창경궁로43길 36",
     sourceUrl: "https://www.instagram.com/green_sori/reel/DFFglpdy4KH/",
     imageUrl: "/cafes/weekendfilm.jpg",
     hours: {
@@ -2628,11 +2628,11 @@ export const cafes: Cafe[] = [
   {
     id: "kracker-house-mapo",
     name: "크래커하우스",
-    area: "연남동",
+    area: "망원동",
     region: "서울",
-    description: "형제가 만든 유쾌한 연남동 라떼 하우스",
+    description: "형제가 만든 유쾌한 라떼 하우스 (연남동에서 망원동으로 이전)",
     tags: ["로스터리·드립"],
-    searchQuery: "서울 마포구 성미산로13길 89",
+    searchQuery: "서울 마포구 월드컵로19길 29",
     sourceUrl: "https://www.instagram.com/green_sori/p/DDUOR85J9-W/",
     imageUrl: "/cafes/kracker-house.jpg",
     commentSummary: "귀엽고 따뜻한 공간이라는 반응, 저장하고 꼭 가보겠다는 댓글이 많아요",
@@ -3018,11 +3018,11 @@ export const cafes: Cafe[] = [
   {
     id: "pfiff-espresso-junggu",
     name: "피프에스프레소바",
-    area: "충무로",
+    area: "연남동",
     region: "서울",
-    description: "트리플그라니따가 생각나는 충무로 에스프레소바",
+    description: "트리플그라니따가 생각나는 에스프레소바 (충무로에서 연남동으로 이전)",
     tags: ["로스터리·드립"],
-    searchQuery: "서울 중구 충무로4길 3",
+    searchQuery: "서울 마포구 성미산로29길 5",
     sourceUrl: "https://www.instagram.com/green_sori/reel/C_NkqHaPsLx/",
     imageUrl: "/cafes/pfiff-espresso.jpg",
     hours: {
