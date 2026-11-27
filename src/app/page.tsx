@@ -59,7 +59,7 @@ export default function Home() {
             Coffee · Spaces · Travel
           </p>
           <h2 className="mt-1.5 text-xl font-semibold leading-snug text-[#3d2c1e] sm:text-2xl dark:text-[#f0e6d5]">
-            오늘은 어느 카페에서 쉬어 갈까요?
+            A café for today&rsquo;s mood
           </h2>
           <p className="mt-1 text-sm leading-relaxed text-[#6e5a41] dark:text-[#b09b7e]">
             그린소리가 직접 다녀온 {cafes.length}곳의 카페를 지도와 목록으로 천천히 둘러보세요.
