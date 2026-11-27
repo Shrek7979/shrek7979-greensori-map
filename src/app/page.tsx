@@ -1,5 +1,6 @@
 import KakaoMap from "@/components/KakaoMap";
 import { cafes } from "@/data/cafes";
+import { TAGS } from "@/lib/tags";
 import Image from "next/image";
 import Link from "next/link";
 import InstallButton from "./install-button";
@@ -63,6 +64,19 @@ export default function Home() {
           <p className="mt-1 text-sm leading-relaxed text-[#6e5a41] dark:text-[#b09b7e]">
             그린소리가 직접 다녀온 {cafes.length}곳의 카페를 지도와 목록으로 천천히 둘러보세요.
           </p>
+          <nav className="mt-3 flex flex-wrap items-center gap-1.5" aria-label="테마별 카페 모음">
+            <span className="mr-1 text-xs text-[#7a6548] dark:text-[#a8957a]">테마별 모음</span>
+            {TAGS.map((t) => (
+              <Link
+                key={t.slug}
+                href={`/tag/${t.slug}`}
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#e6dcca] bg-[#fbf7f0] px-2.5 py-0.5 text-xs font-medium text-[#5c4632] transition hover:bg-[#f2e9d8] dark:border-[#3a2e23] dark:bg-[#231b14] dark:text-[#c8b79c] dark:hover:bg-[#2a2018]"
+              >
+                <span className="h-2 w-2 rounded-full" style={{ backgroundColor: t.accent }} />
+                {t.label}
+              </Link>
+            ))}
+          </nav>
         </section>
         <KakaoMap cafes={cafes} />
       </main>

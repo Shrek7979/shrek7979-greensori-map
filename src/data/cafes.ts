@@ -45,6 +45,10 @@ export const cafes: Cafe[] = [
     coords: { lat: 33.5774505, lng: 130.3770852 },
     imageUrl: "/cafes/coffee-hiiragi-fukuoka.jpg",
     menu: "직접 고른 빈티지 잔에 내리는 커피",
+    hours: {
+      text: "화–일 11:00–21:30 · 월 휴무",
+      schedule: [{ days: [0, 2, 3, 4, 5, 6], open: "11:00", close: "21:30" }],
+    },
     commentSummary: "해외 팬들까지 감탄한 클래식 킷사텐, 좋아요 1.1만의 인기 게시물이에요",
   },
   {
@@ -5197,6 +5201,7 @@ export const cafes: Cafe[] = [
     searchQuery: "EL TREN COFFEE ROASTERS 2-17-21 Hirao Chuo Ward Fukuoka",
     coords: { lat: 33.5746954, lng: 130.4027108 },
     sourceUrl: "https://www.instagram.com/green_sori/reel/DcLgmawTmsZ/",
+    imageUrl: "/cafes/fukuoka-five-cafes.jpg",
     addedAt: "2026-09-07",
     hours: {
       text: "수-금 07:00–16:00 · 토-일 09:00–18:00",
@@ -5217,6 +5222,7 @@ export const cafes: Cafe[] = [
     searchQuery: "COFFEE COUNTY FUKUOKA 1-21-21 Takasago Chuo Ward Fukuoka",
     coords: { lat: 33.5807531, lng: 130.4050221 },
     sourceUrl: "https://www.instagram.com/green_sori/reel/DcLgmawTmsZ/",
+    imageUrl: "/cafes/fukuoka-five-cafes.jpg",
     addedAt: "2026-09-07",
     hours: {
       text: "10:00–18:30",

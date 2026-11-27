@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Cafe } from "@/types/cafe";
 import { isOpenNow, hasSchedule } from "@/lib/hours";
+import { precomputedCoords } from "@/data/coords";
 
 const SEOUL_CENTER = { lat: 37.5665, lng: 126.978 };
 const ALL_REGION = "전체";
@@ -970,6 +971,12 @@ export default function KakaoMap({ cafes }: Props) {
               });
               continue;
             }
+            // 미리 계산해 둔 좌표 (주소가 바뀌면 키가 달라져 자동으로 다시 검색)
+            const pre = precomputedCoords[cafe.searchQuery];
+            if (pre) {
+              addMarker(cafe, { y: String(pre[0]), x: String(pre[1]) });
+              continue;
+            }
             const cached = cache[cafe.searchQuery];
             if (cached && Date.now() - cached.t < CACHE_TTL) {
               addMarker(cafe, cached);
@@ -1820,8 +1827,8 @@ export default function KakaoMap({ cafes }: Props) {
                     )},${pos.y},${pos.x}`
                   : null;
                 // 해외: 카카오 대신 구글맵 링크
-                const googleUrl = cafe.coords
-                  ? `https://www.google.com/maps/search/?api=1&query=${cafe.coords.lat},${cafe.coords.lng}`
+                const googleUrl = isOverseas && cafe.coords
+                  ?`https://www.google.com/maps/search/?api=1&query=${cafe.coords.lat},${cafe.coords.lng}`
                   : null;
                 return (
                   <div
