@@ -59,8 +59,11 @@ export default function Home() {
             Coffee · Spaces · Travel
           </p>
           <h2 className="mt-1.5 text-xl font-semibold leading-snug text-[#3d2c1e] sm:text-2xl dark:text-[#f0e6d5]">
-            Moments brewed slowly, kept like film
+            &ldquo;I loafe and invite my soul&rdquo;
           </h2>
+          <p className="mt-0.5 font-serif text-xs italic text-[#a2865f] dark:text-[#b39a76]">
+            &mdash; Walt Whitman, <cite>Song of Myself</cite>
+          </p>
           <p className="mt-1 text-sm leading-relaxed text-[#6e5a41] dark:text-[#b09b7e]">
             그린소리가 직접 다녀온 {cafes.length}곳의 카페를 지도와 목록으로 천천히 둘러보세요.
           </p>
