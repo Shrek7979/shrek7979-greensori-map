@@ -235,6 +235,15 @@ export default async function CafePage({ params }: Props) {
                   인스타 원본 ↗
                 </a>
               )}
+              {cafe.updatedSourceUrl && cafe.updatedSourceUrl !== cafe.sourceUrl && (
+                <a
+                  href={cafe.updatedSourceUrl}
+                  rel="noopener"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#dcc9ad] bg-white/80 px-4 py-1.5 text-sm font-semibold text-[#6f4e37] shadow-sm transition hover:bg-white dark:border-[#3a2e23] dark:bg-[#231b14]/70 dark:text-[#d3bd9c] dark:hover:bg-[#2a2018]"
+                >
+                  새 영상 ↗
+                </a>
+              )}
               {mapUrl && (
                 <a
                   href={mapUrl}

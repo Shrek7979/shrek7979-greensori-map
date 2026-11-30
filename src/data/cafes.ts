@@ -143,6 +143,8 @@ export const cafes: Cafe[] = [
     searchQuery: "오샤베리 성산동 성미산로5길",
     sourceUrl: "https://www.instagram.com/green_sori/reel/DbVdWNnzfY0/",
     imageUrl: "/cafes/oshaberi-mapo.jpg",
+    updatedAt: "2026-11-30",
+    updatedSourceUrl: "https://www.instagram.com/green_sori/reel/DgPoBP5BzJI/",
     hours: {
       text: "08:00–18:00",
       schedule: [{ days: [0, 1, 2, 3, 4, 5, 6], open: "08:00", close: "18:00" }],
