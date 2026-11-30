@@ -5771,4 +5771,20 @@ export const cafes: Cafe[] = [
       schedule: [{ days: [1, 2, 3, 4, 5], open: "11:00", close: "21:00" }, { days: [0, 6], open: "10:30", close: "21:00" }],
     },
   },
+  {
+    id: "vanya-roasters-hongeun",
+    name: "바냐아저씨",
+    area: "홍은동",
+    region: "서울",
+    description: "친구 집에 초대받은 듯 편안한 홍은동 로스터리 카페로, 손글씨와 영화 포스터가 채운 벽과 단골의 취향을 기억하는 사장님의 따뜻한 커피가 있는 곳",
+    tags: ["로스터리·드립", "동네·아지트"],
+    searchQuery: "서울 서대문구 포방터길 68",
+    sourceUrl: "https://www.instagram.com/green_sori/reel/DgKfG0Synv7/",
+    imageUrl: "/cafes/vanya-roasters-hongeun.jpg",
+    addedAt: "2026-11-30",
+    hours: {
+      text: "09:00–16:00 · 목 휴무",
+      schedule: [{ days: [0, 1, 2, 3, 5, 6], open: "09:00", close: "16:00" }],
+    },
+  },
 ];
