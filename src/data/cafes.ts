@@ -5789,4 +5789,21 @@ export const cafes: Cafe[] = [
       schedule: [{ days: [0, 1, 2, 3, 5, 6], open: "09:00", close: "16:00" }],
     },
   },
+  {
+    id: "mccullee-coffee-euljiro",
+    name: "맥컬리커피",
+    area: "을지로",
+    region: "서울",
+    description: "을지로 골목의 좁은 계단 위, 노란 벽과 초록 의자, 액자와 네온사인이 미국 빈티지 커피숍을 떠올리게 하는 로스터리 카페로, 오후 두 시면 조명이 꺼지며 더 아늑한 분위기로 바뀌는 곳",
+    tags: ["로스터리·드립", "감성·인테리어"],
+    searchQuery: "서울 중구 충무로5길 6-1",
+    sourceUrl: "https://www.instagram.com/green_sori/reel/DgZ6nY0S-IN/",
+    imageUrl: "/cafes/mccullee-coffee-euljiro.jpg",
+    addedAt: "2026-12-05",
+    menu: "커피, 피칸파이",
+    hours: {
+      text: "화–금·일 12:00–20:00 · 토 12:00–22:00 · 월 휴무",
+      schedule: [{ days: [0, 2, 3, 4, 5], open: "12:00", close: "20:00" }, { days: [6], open: "12:00", close: "22:00" }],
+    },
+  },
 ];
