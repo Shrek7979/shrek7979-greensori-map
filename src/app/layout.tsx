@@ -68,6 +68,10 @@ export default function RootLayout({
       lang="ko"
       className={`${geistSans.variable} ${geistMono.variable} ${cuteFont.variable} h-full antialiased`}
     >
+      <head>
+        {/* Ctrl+S(⌘S) 페이지 저장 막기 */}
+        <script dangerouslySetInnerHTML={{ __html: "addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.code==='KeyS')e.preventDefault()},true)" }} />
+      </head>
       <body className="min-h-full flex flex-col">
         <script
           dangerouslySetInnerHTML={{
