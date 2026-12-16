@@ -5852,4 +5852,21 @@ export const cafes: Cafe[] = [
       schedule: [{ days: [0, 1, 2, 3, 4, 5, 6], open: "10:30", close: "24:00" }],
     },
   },
+  {
+    id: "light-and-salt-yeonnam",
+    name: "빛과소금",
+    area: "연남동",
+    region: "서울",
+    description: "따스한 우드톤 공간에 은은한 조명과 커다란 스피커, LP가 어우러지고 80~90년대 레트로 음악이 흐르는 연남동 한식 다이닝",
+    tags: ["LP·음악", "감성·인테리어"],
+    searchQuery: "서울 마포구 동교로41길 32",
+    sourceUrl: "https://www.instagram.com/green_sori/reel/Dgr8v7KhJlh/",
+    imageUrl: "/cafes/light-and-salt-yeonnam.jpg",
+    addedAt: "2026-12-16",
+    menu: "유부육회 · 된장 회무침 · 솥밥",
+    hours: {
+      text: "화–일 17:00–24:00 · 월 휴무",
+      schedule: [{ days: [0, 2, 3, 4, 5, 6], open: "17:00", close: "24:00" }],
+    },
+  },
 ];
