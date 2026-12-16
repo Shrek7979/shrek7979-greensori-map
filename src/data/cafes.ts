@@ -433,6 +433,8 @@ export const cafes: Cafe[] = [
     searchQuery: "조셉의커피나무 성북동",
     sourceUrl: "https://www.instagram.com/green_sori/reel/DYE5XQdz2Cu/",
     imageUrl: "/cafes/joseph-coffee-tree.jpg",
+    updatedAt: "2026-12-16",
+    updatedSourceUrl: "https://www.instagram.com/green_sori/reel/Dg7Z72FSMTi/",
     hours: {
       text: "매일 11:30–22:00",
       schedule: [{ days: [0, 1, 2, 3, 4, 5, 6], open: "11:30", close: "22:00" }],
@@ -1075,6 +1077,8 @@ export const cafes: Cafe[] = [
     searchQuery: "커피해피 분당 서현로494번길",
     sourceUrl: "https://www.instagram.com/green_sori/reel/DT7q2F9kvlb/",
     imageUrl: "/cafes/coffee-happy.jpg",
+    updatedAt: "2026-12-16",
+    updatedSourceUrl: "https://www.instagram.com/green_sori/reel/Dg7Z72FSMTi/",
     hours: {
       text: "월–토 10:00–19:00 · 일 11:00–19:00",
       schedule: [{ days: [1, 2, 3, 4, 5, 6], open: "10:00", close: "19:00" }, { days: [0], open: "11:00", close: "19:00" }],
@@ -1171,6 +1175,8 @@ export const cafes: Cafe[] = [
     searchQuery: "카페히읗 용인 흥덕2로65번길",
     sourceUrl: "https://www.instagram.com/green_sori/p/DTSey9HknE1/",
     imageUrl: "/cafes/cafe-hieut.jpg",
+    updatedAt: "2026-12-16",
+    updatedSourceUrl: "https://www.instagram.com/green_sori/reel/Dg7Z72FSMTi/",
     hours: {
       text: "11:00–23:00 · 월 휴무",
       schedule: [{ days: [0, 2, 3, 4, 5, 6], open: "11:00", close: "23:00" }],
@@ -1473,6 +1479,8 @@ export const cafes: Cafe[] = [
     searchQuery: "우녹 후암동 두텁바위로1길",
     sourceUrl: "https://www.instagram.com/green_sori/p/DSUsELdEjcR/",
     imageUrl: "/cafes/unok-yongsan.jpg",
+    updatedAt: "2026-12-16",
+    updatedSourceUrl: "https://www.instagram.com/green_sori/reel/Dg7Z72FSMTi/",
     hours: {
       text: "11:00–22:00",
       schedule: [{ days: [0, 1, 2, 3, 4, 5, 6], open: "11:00", close: "22:00" }],
@@ -2588,6 +2596,8 @@ export const cafes: Cafe[] = [
     searchQuery: "구덴구덴 퇴계로8길",
     sourceUrl: "https://www.instagram.com/green_sori/p/DEZvqxnJlDQ/",
     imageUrl: "/cafes/gudenguden.jpg",
+    updatedAt: "2026-12-16",
+    updatedSourceUrl: "https://www.instagram.com/green_sori/reel/Dg7Z72FSMTi/",
     hours: {
       text: "월–수·금 11:00–19:00 · 토·일 12:00–20:00 · 목 휴무",
       schedule: [
@@ -5589,6 +5599,8 @@ export const cafes: Cafe[] = [
     searchQuery: "서울 종로구 자하문로1길 50",
     sourceUrl: "https://www.instagram.com/green_sori/reel/De6p3sOzVZE/",
     imageUrl: "/cafes/vivalla-seochon.jpg",
+    updatedAt: "2026-12-16",
+    updatedSourceUrl: "https://www.instagram.com/green_sori/reel/Dg7Z72FSMTi/",
     addedAt: "2026-10-29",
     menu: "커피 · 타마고산도",
     hours: {
@@ -5804,6 +5816,40 @@ export const cafes: Cafe[] = [
     hours: {
       text: "화–금·일 12:00–20:00 · 토 12:00–22:00 · 월 휴무",
       schedule: [{ days: [0, 2, 3, 4, 5], open: "12:00", close: "20:00" }, { days: [6], open: "12:00", close: "22:00" }],
+    },
+  },
+  {
+    id: "small-coffee-mangwon",
+    name: "스몰커피",
+    area: "망원동",
+    region: "서울",
+    description: "따뜻한 나무 가구와 식물, 취향이 묻어나는 음반과 블라인드 사이로 스며드는 햇살이 일본 여행길의 소박하고 정겨운 카페를 떠올리게 하는 망원동 카페",
+    tags: ["동네·아지트", "LP·음악"],
+    searchQuery: "서울 마포구 포은로 64",
+    sourceUrl: "https://www.instagram.com/green_sori/reel/DgkPrAryDKR/",
+    imageUrl: "/cafes/small-coffee-mangwon.jpg",
+    addedAt: "2026-12-16",
+    menu: "커피",
+    hours: {
+      text: "월–목 12:00–19:00 · 금·토 12:00–20:00 · 일 휴무 (인스타 참조)",
+      schedule: [{ days: [1, 2, 3, 4], open: "12:00", close: "19:00" }, { days: [5, 6], open: "12:00", close: "20:00" }],
+    },
+  },
+  {
+    id: "rossi-hannam",
+    name: "로씨",
+    area: "한남동",
+    region: "서울",
+    description: "계단 서너 칸을 내려가면 앤티크 가구와 오래된 오디오, 턴테이블이 놓인 이국의 작은 오두막 같은 공간이 펼쳐지는 한남동 카페",
+    tags: ["감성·인테리어", "한옥·레트로"],
+    searchQuery: "서울 용산구 대사관로31길 19-10",
+    sourceUrl: "https://www.instagram.com/green_sori/reel/Dgzr1ozS3pD/",
+    imageUrl: "/cafes/rossi-hannam.jpg",
+    addedAt: "2026-12-16",
+    menu: "커피 · 밀크티 · 와인 · 위스키",
+    hours: {
+      text: "매일 10:30–24:00",
+      schedule: [{ days: [0, 1, 2, 3, 4, 5, 6], open: "10:30", close: "24:00" }],
     },
   },
 ];
