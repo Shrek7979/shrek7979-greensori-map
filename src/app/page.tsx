@@ -10,6 +10,11 @@ export default function Home() {
   return (
     <div className="flex min-h-screen flex-col bg-[#f7f2ea] font-sans dark:bg-[#17130f]">
       <header className="gs-header border-b border-[#e3d8c6] px-6 py-9 dark:border-[#2e251c]">
+        <div className="mx-auto -mt-6 mb-2 max-w-6xl">
+          <a href="https://shrekmath-hub.vercel.app/" className="inline-flex min-h-8 items-center text-sm text-[#6e5a41] hover:underline dark:text-[#b09b7e]">
+            ‹ Shrek Math Hub
+          </a>
+        </div>
         <div className="mx-auto flex max-w-6xl items-center gap-4">
           <a
             href="https://www.instagram.com/green_sori/"
