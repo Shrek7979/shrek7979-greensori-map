@@ -5888,4 +5888,21 @@ export const cafes: Cafe[] = [
       schedule: [{ days: [2, 3, 4], open: "11:00", close: "22:00" }, { days: [0, 1, 5, 6], open: "08:00", close: "22:00" }],
     },
   },
+  {
+    id: "cafe-hito-haeridangil",
+    name: "카페히토",
+    area: "해리단길",
+    region: "부산",
+    description: "높은 빌딩 사이 작은 나무집에 둥근 조명과 단아한 다기가 놓여, 일본 전통 가옥 같은 차분하고 고즈넉한 분위기를 느낄 수 있는 해리단길 카페",
+    tags: ["감성·인테리어", "디저트·빵"],
+    searchQuery: "부산 해운대구 우동1로20번길 56",
+    sourceUrl: "https://www.instagram.com/green_sori/reel/DhaU74QBq93/",
+    imageUrl: "/cafes/cafe-hito-haeridangil.jpg",
+    addedAt: "2026-12-27",
+    menu: "금목서 라떼 · 교토 우지 말차 · 모나카 모찌 · 딸기 모찌",
+    hours: {
+      text: "월·수–금 09:30–17:00 · 화 10:30–17:00 · 토·일 08:30–17:30",
+      schedule: [{ days: [1, 3, 4, 5], open: "09:30", close: "17:00" }, { days: [2], open: "10:30", close: "17:00" }, { days: [0, 6], open: "08:30", close: "17:30" }],
+    },
+  },
 ];
