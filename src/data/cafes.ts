@@ -5905,4 +5905,21 @@ export const cafes: Cafe[] = [
       schedule: [{ days: [1, 3, 4, 5], open: "09:30", close: "17:00" }, { days: [2], open: "10:30", close: "17:00" }, { days: [0, 6], open: "08:30", close: "17:30" }],
     },
   },
+  {
+    id: "cafe-kosame-guwoldong",
+    name: "카페 코사메",
+    area: "구월동",
+    region: "인천",
+    description: "가랑비를 뜻하는 이름처럼 소박하고 차분한 일본의 정취 속에서 정성스럽게 내린 커피와 쫀득한 일본식 당고, 잔잔한 음악을 즐길 수 있는 구월동 골목 카페",
+    tags: ["감성·인테리어", "디저트·빵"],
+    searchQuery: "인천 남동구 인주대로522번길 23",
+    sourceUrl: "https://www.instagram.com/green_sori/reel/DhfdV_ABS8-/",
+    imageUrl: "/cafes/cafe-kosame-guwoldong.jpg",
+    addedAt: "2026-12-31",
+    menu: "커피 · 일본식 당고",
+    hours: {
+      text: "월–수·금–일 12:00–19:00 (라스트오더 18:30) · 목 휴무",
+      schedule: [{ days: [0, 1, 2, 3, 5, 6], open: "12:00", close: "19:00" }],
+    },
+  },
 ];
